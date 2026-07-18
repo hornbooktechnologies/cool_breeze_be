@@ -14,7 +14,10 @@ const fonts = {
 pdfmake.setFonts(fonts);
 
 // Path to logo file for PDF background watermark & header logo
-const logoPath = path.join(__dirname, "..", "assets", "logo.png");
+const logoPath = path.join(__dirname, "..", "assets", "logo.jpg");
+const companyName = "DD COOL BREEZE";
+const companyDisplayName = "DD Cool Breeze";
+const instagramHandle = "ddcoolbreeze";
 
 // SVG Paths for vector sharp icons (white stroke)
 const phoneSvg = `<svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
@@ -140,7 +143,7 @@ exports.generateEstimationPdf = (docData) => {
                   {
                     columns: [
                       { svg: instaSvg, width: 10, height: 10, margin: [0, 1.5, 0, 0] },
-                      { text: "venus_aircon_", style: "footerText", margin: [4, 1.8, 0, 0] }
+                      { text: instagramHandle, style: "footerText", margin: [4, 1.8, 0, 0] }
                     ],
                     width: "17%"
                   }
@@ -165,7 +168,7 @@ exports.generateEstimationPdf = (docData) => {
           },
           {
             stack: [
-              { text: "VENUS AIRCON", style: "brandSubtitle", alignment: "right" },
+              { text: companyName, style: "brandSubtitle", alignment: "right" },
               { text: "AIR CONDITIONING SERVICE & INSTALLATION", style: "brandTagline", alignment: "right" },
             ],
             margin: [0, 18, 0, 0],
@@ -277,7 +280,7 @@ exports.generateEstimationPdf = (docData) => {
       // 7. Corporate Footer Note
       {
         margin: [0, 30, 0, 0],
-        text: "Thank you for choosing Venus Aircon! We guarantee quality craftsmanship and premium service.",
+        text: `Thank you for choosing ${companyDisplayName}! We guarantee quality craftsmanship and premium service.`,
         style: "footerNote",
         alignment: "center",
       },

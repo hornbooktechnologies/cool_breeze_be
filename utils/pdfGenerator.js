@@ -119,34 +119,20 @@ exports.generateEstimationPdf = (docData) => {
                   {
                     columns: [
                       { svg: phoneSvg, width: 10, height: 10, margin: [0, 1.5, 0, 0] },
-                      { text: "+91 88669 98327", style: "footerText", margin: [4, 1.8, 0, 0] }
+                      { text: "+91 85309 62592", style: "footerText", margin: [4, 1.8, 0, 0] }
                     ],
-                    width: "25%"
+                    width: "50%"
                   },
                   // Address
                   {
                     columns: [
+                      { width: "*", text: "" },
                       { svg: pinSvg, width: 10, height: 10, margin: [0, 1.5, 0, 0] },
-                      { text: "Nikol, Ahmedabad.", style: "footerText", margin: [4, 1.8, 0, 0] }
+                      { text: "Nikol, Ahmedabad.", style: "footerText", margin: [4, 1.8, 0, 0], width: "auto" }
                     ],
-                    width: "29%"
+                    width: "50%"
                   },
-                  // Email
-                  {
-                    columns: [
-                      { svg: mailSvg, width: 11, height: 9, margin: [0, 2, 0, 0] },
-                      { text: "jhirpara88@gmail.com", style: "footerText", margin: [4, 1.8, 0, 0] }
-                    ],
-                    width: "29%"
-                  },
-                  // Instagram
-                  {
-                    columns: [
-                      { svg: instaSvg, width: 10, height: 10, margin: [0, 1.5, 0, 0] },
-                      { text: instagramHandle, style: "footerText", margin: [4, 1.8, 0, 0] }
-                    ],
-                    width: "17%"
-                  }
+                 
                 ],
               },
             ],
@@ -170,6 +156,7 @@ exports.generateEstimationPdf = (docData) => {
             stack: [
               { text: companyName, style: "brandSubtitle", alignment: "right" },
               { text: "AIR CONDITIONING SERVICE & INSTALLATION", style: "brandTagline", alignment: "right" },
+              { text: "Phone: +91 8530962592", style: "brandContact", alignment: "right", margin: [0, 4, 0, 0] },
             ],
             margin: [0, 18, 0, 0],
           },
@@ -302,6 +289,12 @@ exports.generateEstimationPdf = (docData) => {
         bold: true,
         color: "#64748b",
         margin: [0, 2, 0, 0],
+      },
+      brandContact: {
+        fontSize: 10,
+        bold: true,
+        color: "#1e293b",
+        margin: [0, 4, 0, 0],
       },
       docType: {
         fontSize: 24,

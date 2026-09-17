@@ -63,7 +63,7 @@ exports.generateEstimationPdf = (docData) => {
     {},
     {},
     {},
-    { text: `₹ ${parseFloat(total_cost).toFixed(2)}`, style: "tableTotalValue", alignment: "right" },
+    { text: `Rs. ${parseFloat(total_cost).toFixed(2)}`, style: "tableTotalValue", alignment: "right" },
   ]);
 
   const docDefinition = {
